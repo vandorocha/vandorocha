@@ -1,215 +1,124 @@
 <div align="center">
 
-<!-- Header animado com typing SVG -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3500&pause=1200&color=6C63FF&center=true&vCenter=true&multiline=false&repeat=true&width=750&height=45&lines=Vando+Rocha;Especialista+em+Banco+de+Dados+%26+ETL;SQL+Server+%C2%B7+PostgreSQL+%C2%B7+Oracle;BI+%26+Automa%C3%A7%C3%A3o" alt="Typing SVG" /></a>
+# Vando Rocha
 
-<br/>
+**Analista de ETL Sênior · Engenharia de dados: pipelines, SQL, Python, PySpark, AWS · Aplicações web**
 
-<!-- Badges de contato -->
-[![LinkedIn](https://img.shields.io/badge/-Vanderlândio%20Rocha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vanderlandio-rocha/)
-[![Gmail](https://img.shields.io/badge/-vanderlandio.zr@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanderlandio.zr@gmail.com)
-[![GitHub](https://img.shields.io/badge/-vandorocha-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vandorocha)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=vandorocha&color=6C63FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
+<a href="https://www.linkedin.com/in/vanderlandio-rocha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"/></a> <a href="mailto:vanderlandio.zr@gmail.com"><img src="https://img.shields.io/badge/vanderlandio.zr@gmail.com-24292F?style=flat-square" alt="E-mail"/></a>
 
 </div>
 
 ---
 
-## 🧑‍💻 Sobre mim
+Trabalho com dados desde 2022: pipelines, integração de sistemas, modelagem e otimização de bancos de dados. Hoje atuo como analista de ETL sênior, com PySpark, AWS e SQL no dia a dia.
 
-Especialista em Banco de Dados e ETL com experiência em ambientes críticos, atuando com SQL Server, PostgreSQL e Oracle. 
-Meu trabalho envolve modelagem e otimização de bases, criação e sustentação de pipelines de carga (SSIS, Pentaho), desenvolvimento de procedures, views e triggers de alta complexidade, além de dashboards estratégicos em Power BI que impactam diretamente decisões de negócio.
+Antes, fui professor por mais de 8 anos, ensinando matemática, física e química nos ensinos fundamental e médio. Sou formado em Análise e Desenvolvimento de Sistemas e licenciado em Física pela UFPE.
 
-Tenho vivência sólida em integração de sistemas corporativos (ERPs, WMS, APIs) e automação de processos com Python e C#, com entregas que reduziram tempo de ingestão de dados em até 95% e aumentaram a produtividade de equipes em 20%.
+## O que resolvo
 
-Atualmente, estudo Engenharia de Dados em nuvem (Databricks, Spark, AWS) e desenvolvimento web (JavaScript, Node.js, HTML/CSS, Java), expandindo meu stack para arquiteturas modernas e soluções cloud-native.
-
-```text
-🏢  Atualmente    →  Analista de ETL Sênior na .add (pipelines SRO/SUSEP)
-📍  Localização   →  São Caetano – PE, Brasil
-🎓  Formação      →  2x Pós-Graduação (Ciência de Dados & Administração de BD)
-🚀  Foco atual    →  Engenharia de Dados | Cloud | Desenvolvimento Web
-📚  Estudando     →  Arquiteturas em nuvem, APIs RESTful, Front-end moderno
-```
-
----
-
-## 🏆 Resultados & Impacto
-
-<div align="center">
-
-| 🔧 Entrega | 📈 Resultado |
+| Entrega | Resultado |
 |:---|:---|
-| Reestruturação de pipelines PostgreSQL + Pentaho | **↓ 95%** no tempo de ingestão de dados |
-| Redesenho de APIs em Spark/Databricks | Eliminação de falhas críticas em relatórios |
-| Dashboards estratégicos (Power BI & TOTVS FA) | **↑ 20%** na produtividade do time de vendas |
-| Automações com Python e C# | **↓ 30%** no tempo de rotinas críticas |
-| Sustentação de cargas SSIS/SQL Server | Conformidade regulatória SUSEP garantida |
+| Reescrita da integração via API com o maior cliente de uma consultoria atuarial de saúde suplementar (Python + Spark): carga incremental, parâmetros de execução, validações e proteção contra mudanças nos dados | <img src="https://img.shields.io/badge/8%20h%20%E2%86%92%2030%20min-2F855A?style=flat-square" alt="8 h → 30 min"/><br>sem timeouts |
+| Reconstrução, com outro analista, do banco PostgreSQL e da ingestão em Pentaho | <img src="https://img.shields.io/badge/10%20h%20%E2%86%92%20menos%20de%201%20h-2F855A?style=flat-square" alt="10 h → menos de 1 h"/><br>processo mais pesado (diagnóstico de carteira e precificação)<br><br><img src="https://img.shields.io/badge/horas%20%E2%86%92%2010%20min-2F855A?style=flat-square" alt="horas → 10 min"/><br>ETL em R refeito no Pentaho, gravando direto no banco |
 
-</div>
+## Projetos em destaque
 
----
-
-## ⚙️ Tech Stack
-
-<div align="center">
-
-### 🗄️ Bancos de Dados & ETL
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Pentaho](https://img.shields.io/badge/Pentaho-2B579A?style=for-the-badge&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-
-### 📊 BI & Visualização
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![TOTVS Fast Analytics](https://img.shields.io/badge/TOTVS%20Fast%20Analytics-003366?style=for-the-badge&logoColor=white)
-
-### 💻 Linguagens & Desenvolvimento
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logoColor=white)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logoColor=white)
-
-### ☁️ Cloud & Ferramentas
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge&logoColor=white)
-
-</div>
-
----
-
-## 📜 Certificações
-
-<div align="center">
-
-| Certificação | Ano |
-|:---|:---:|
-| 🏅 Turbo SQL – Formação Completa em SQL Server | 2025 |
-| 🏅 AWS re/Start Graduate – Escola da Nuvem | 2024 |
-| 🏅 Google Data Analytics Professional Certificate | 2023 |
-| 🏅 Microsoft Power BI para BI e Data Science – DSA | 2023 |
-| 🏅 Oracle SQL + PL/SQL + Modelagem – Udemy | 2023 |
-| 🏅 Ciências de Dados com Python – DIO | 2023 |
-
-</div>
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=vandorocha&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🚀 Projetos em Destaque
-
-<!-- 
-  ⚠️ IMPORTANTE: Atualize os links abaixo com seus repositórios reais.
-  Se o repo não existir publicamente, o card ainda funciona (diferente dos pin cards).
--->
-
-<div align="center">
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/vandorocha/looqbox-data-challenge"><img src="https://raw.githubusercontent.com/vandorocha/looqbox-data-challenge/HEAD/imagens/vendas_area_1t2019.png" alt="Total de vendas por área de negócio" width="100%"/></a>
 
-### 📊 [Análise de Dados com SQL](https://github.com/vandorocha/projeto-analise-sql)
-Consultas avançadas, dashboards e relatórios de BI com foco em performance e insights estratégicos.
+### [SQL e Python sobre dados de varejo](https://github.com/vandorocha/looqbox-data-challenge)
 
-`SQL` `T-SQL` `Power BI`
+Desafio técnico para analista de dados: consultas SQL em um banco MySQL de varejo, função Python com filtros parametrizados e gráficos a partir das consultas.
 
-</td>
-<td width="50%" valign="top">
-
-### 💻 [Sistema de Gestão Web](https://github.com/vandorocha/sistema-gestao-web)
-Desenvolvimento full-stack para gerenciamento corporativo com interface moderna.
-
-`JavaScript` `Node.js` `HTML/CSS`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔗 [API de Microserviços](https://github.com/vandorocha/api-microservices)
-Integração de sistemas e serviços RESTful com arquitetura escalável.
-
-`Python` `REST API` `Node.js`
+<img src="https://img.shields.io/badge/SQL-6B4FBB?style=flat-square" alt="SQL"/> <img src="https://img.shields.io/badge/MySQL-1F4E79?style=flat-square" alt="MySQL"/> <img src="https://img.shields.io/badge/Python-6B4FBB?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/pandas-0E7C86?style=flat-square" alt="pandas"/> <img src="https://img.shields.io/badge/Seaborn-A67C00?style=flat-square" alt="Seaborn"/>
 
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/vandorocha/challenge_X_telecom"><img src="https://raw.githubusercontent.com/vandorocha/challenge_X_telecom/HEAD/imagens/churn_por_contrato.png" alt="Clientes que cancelaram, por tipo de contrato" width="100%"/></a>
 
-### 📈 [Dashboard de BI](https://github.com/vandorocha/dashboard-bi)
-Visualizações interativas e insights estratégicos a partir de dados reais.
+### [Evasão de clientes (churn) em telecom](https://github.com/vandorocha/challenge_X_telecom)
 
-`Power BI` `SQL` `Python`
+7.043 clientes analisados: churn de 42,7% nos contratos mês a mês contra 2,8% nos de 2 anos. Desafio do programa ONE (Oracle + Alura), com dados fictícios.
+
+<img src="https://img.shields.io/badge/Python-6B4FBB?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/pandas-0E7C86?style=flat-square" alt="pandas"/> <img src="https://img.shields.io/badge/Matplotlib-A67C00?style=flat-square" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Seaborn-A67C00?style=flat-square" alt="Seaborn"/>
 
 </td>
 </tr>
 </table>
-</div>
 
----
+## Tecnologias
 
-## 📊 Atividade Recente
+| | |
+|:---|:---|
+| **Dados e ETL** | <img src="https://img.shields.io/badge/PySpark-0E7C86?style=flat-square" alt="PySpark"/> <img src="https://img.shields.io/badge/Apache%20Spark-0E7C86?style=flat-square" alt="Apache Spark"/> <img src="https://img.shields.io/badge/Pentaho-0E7C86?style=flat-square" alt="Pentaho"/> <img src="https://img.shields.io/badge/SSIS-0E7C86?style=flat-square" alt="SSIS"/> <img src="https://img.shields.io/badge/AWS%20Glue-0E7C86?style=flat-square" alt="AWS Glue"/> |
+| **Bancos de dados** | <img src="https://img.shields.io/badge/SQL%20Server-1F4E79?style=flat-square" alt="SQL Server"/> <img src="https://img.shields.io/badge/PostgreSQL-1F4E79?style=flat-square" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Oracle-1F4E79?style=flat-square" alt="Oracle"/> <img src="https://img.shields.io/badge/DB2-1F4E79?style=flat-square" alt="DB2"/> |
+| **Nuvem** | <img src="https://img.shields.io/badge/AWS%20Glue-B85C00?style=flat-square" alt="AWS Glue"/> <img src="https://img.shields.io/badge/Athena-B85C00?style=flat-square" alt="Athena"/> <img src="https://img.shields.io/badge/Lambda-B85C00?style=flat-square" alt="Lambda"/> |
+| **Linguagens** | <img src="https://img.shields.io/badge/SQL-6B4FBB?style=flat-square" alt="SQL"/> <img src="https://img.shields.io/badge/Python-6B4FBB?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/C%23-6B4FBB?style=flat-square" alt="C#"/> |
+| **BI** | <img src="https://img.shields.io/badge/Power%20BI-A67C00?style=flat-square" alt="Power BI"/> <img src="https://img.shields.io/badge/TOTVS%20Fast%20Analytics-A67C00?style=flat-square" alt="TOTVS Fast Analytics"/> |
+| **Web** | <img src="https://img.shields.io/badge/Next.js-2F855A?style=flat-square" alt="Next.js"/> <img src="https://img.shields.io/badge/React-2F855A?style=flat-square" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-2F855A?style=flat-square" alt="TypeScript"/> <img src="https://img.shields.io/badge/Tailwind%20CSS-2F855A?style=flat-square" alt="Tailwind CSS"/> <img src="https://img.shields.io/badge/Prisma-2F855A?style=flat-square" alt="Prisma"/> <img src="https://img.shields.io/badge/SvelteKit-2F855A?style=flat-square" alt="SvelteKit"/> |
 
-<div align="center">
+## Trajetória
 
-[![Vanderlândio's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vandorocha&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6C63FF&line=6C63FF&point=FFFFFF)](https://github.com/vandorocha)
+<details>
+<summary><b>Analista de ETL Sênior</b> · Empresa de tecnologia para o mercado segurador · 11/2025 – atual</summary>
 
-</div>
+<br>
 
----
+*Primeiro projeto: sistema regulatório construído do zero.* Em equipe, como responsável pelo ETL, com autonomia na modelagem, na escolha das ferramentas e no desenho da solução.
+- Modelo de dados em SQL Server: tabelas, relacionamentos e constraints, com camadas de ingestão, transformação e validação.
+- Cargas em stored procedures T-SQL, da ingestão dos dados operacionais dos clientes aos arquivos prontos para envio, com integridade referencial, tratamento de exceções e rastreabilidade de erros.
+- Validações de qualidade antes do envio, cobrindo as regras dos layouts exigidos.
+- Documentação: mapeamento de campos, regras de transformação, dicionário de dados e fluxos de carga.
+- Interlocução técnica com as equipes de TI e de negócio dos clientes: alinhamentos, ajustes de layout e homologações.
 
-## 🗺️ Trajetória Profissional
+*Projeto atual, em cliente:* pipelines de dados na AWS (Glue, Athena e Lambda), com PySpark, Python e DB2.
 
-```mermaid
-timeline
-    title Evolução Profissional
-    2021 : 🎓 Graduação em ADS – Estácio
-    2022 : 📚 Pós-Graduação em Admin. de BD
-         : 🏢 Cardeal Distribuidora – Analista de Desenvolvimento
-    2023 : 🏅 Google Data Analytics Certificate
-         : 🏅 Oracle SQL + PL/SQL
-    2024 : 🏢 Result Consultoria – Analista de Banco de Dados
-         : ☁️ AWS re/Start Graduate
-         : 📚 Pós-Graduação em Ciência de Dados
-    2025 : 🏢 Confitec – Desenvolvedor SQL
-         : 🏢 .add – Analista de ETL Sênior
-         : 🏅 Turbo SQL – Formação Completa
-```
+</details>
 
----
+<details>
+<summary><b>Desenvolvedor SQL</b> · Empresa de software para o mercado segurador · 02/2025 – 08/2025</summary>
 
-<div align="center">
+<br>
 
-### 💬 Vamos conversar?
+Sustentação do banco SQL Server de um sistema de relatórios regulatórios.
+- Monitoramento e correção das cargas diárias de dados dos clientes.
+- Procedures, views e consultas para as rotinas de carga e os relatórios.
+- Criação de menus e relatórios no sistema.
+- Rotinas de carga no SSIS, com scripts em C#.
 
-Estou sempre aberto a trocar ideias sobre **Engenharia de Dados**, **Banco de Dados**, **Desenvolvimento Web** e **novas tecnologias**.
+</details>
 
-<br/>
+<details>
+<summary><b>Analista de banco de dados</b> · Consultoria atuarial de saúde suplementar · 02/2024 – 01/2025</summary>
 
-[![LinkedIn](https://img.shields.io/badge/-Me%20encontre%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vanderlandio-rocha/)
-[![Email](https://img.shields.io/badge/-Envie%20um%20email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanderlandio.zr@gmail.com)
+<br>
 
-<br/>
+Reconstrução do banco PostgreSQL e da ingestão em Pentaho; reescrita da integração via API com o maior cliente (Python + Spark). Resultados em "O que resolvo".
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer" width="100%"/>
+</details>
 
-</div>
+<details>
+<summary><b>Analista de desenvolvimento de sistemas</b> · Distribuidora atacadista · 03/2022 – 08/2023</summary>
+
+<br>
+
+Função dividida entre a parte técnica e a gestão de projetos.
+- Trade Marketing: implantação do sistema integrado ao ERP Winthor — views de integração no Oracle, testes das funcionalidades e treinamento dos promotores de venda. Segundo a supervisão da área, a produtividade dos promotores subiu cerca de 20% depois da implantação.
+- Sistema orçamentário PlanejaMais (IBM): views, validações e relatórios no banco para a integração; condução do projeto, com reuniões de alinhamento e acompanhamento do cronograma.
+- BI no TOTVS Fast Analytics (GoodData): painéis de vendas, inadimplência, perfil de clientes e metas, do banco ao painel — views de integração no Oracle, modelagem no CloudConnect e montagem dos painéis.
+- Integrações: boletos bancários entre o Winthor e o banco de dados; na análise de crédito (Serasa), diagnóstico de falhas consultando os dados da integração dos dois lados e proposta de correções.
+- Banco Oracle: tuning de consultas, consultas complexas para as áreas de negócio e participação na migração do banco para a nuvem TOTVS.
+
+</details>
+
+## Formação
+
+| Curso | Instituição | Ano |
+|:---|:---|:---:|
+| Pós-graduação em Engenharia de Dados | PUC Minas | em curso |
+| Pós-graduação em Ciência de Dados e Big Data Analytics | Faculdade IMES | 2025 |
+| Pós-graduação em Administração de Banco de Dados | Faculdade Focus | 2022 |
+| Análise e Desenvolvimento de Sistemas | Estácio | 2021 |
+| Licenciatura em Física | UFPE | 2023 |
